@@ -692,3 +692,9 @@
     .news-date,
     .about-photos figcaption { font-size: .875rem; }
 }
+
+/* Hero matches the content width used by .section-content */
+.home-container {
+    max-width: 1280px;
+    margin: 0 auto;
+}

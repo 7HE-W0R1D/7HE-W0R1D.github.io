@@ -537,3 +537,13 @@ img.zoomable:hover {
 .stat strong,
 .section-dark-100 .stat strong, .section-dark-200 .stat strong,
 .section-dark-300 .stat strong, .section-dark-400 .stat strong { color: var(--frost-deep); }
+
+/* Header + hero media share the content width used by .section-content */
+.project-header,
+.project-header + section {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: calc(1280px + 6rem); /* 1280px content + 3rem padding each side */
+    margin-left: auto;
+    margin-right: auto;
+}
